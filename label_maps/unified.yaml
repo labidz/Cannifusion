@@ -1,0 +1,7 @@
+classes: [positive, relaxed_neutral, negative, aggressive]
+map:
+  KDE: {angry: aggressive, happy: positive, relaxed: relaxed_neutral, sad: negative}
+  DFE: {angry: aggressive, happy: positive, neutral: relaxed_neutral, sad: negative}
+  PAN: {exploring: null, sadness: negative, playing: positive, rage: aggressive, fear: negative, affectionate: positive, lust: null}
+  BRE: {positive_anticipation: positive, frustration: negative}
+  POS: {anger: aggressive, fear: negative, happiness: positive, relaxation: relaxed_neutral}

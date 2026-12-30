@@ -1,0 +1,27 @@
+KDE:
+  classes: [angry, happy, relaxed, sad]
+  aliases: {}
+DFE:
+  classes: [angry, happy, neutral, sad]
+  aliases:
+    sleepy: neutral
+PAN:
+  classes: [exploring, sadness, playing, rage, fear, affectionate, lust]
+  aliases:
+    sad: sadness
+    play: playing
+    affection: affectionate
+    care: affectionate
+    seeking: exploring
+BRE:
+  classes: [positive_anticipation, frustration]
+  aliases:
+    positive: positive_anticipation
+    anticipation: positive_anticipation
+    negative: frustration
+POS:
+  classes: [anger, fear, happiness, relaxation]
+  aliases:
+    angry: anger
+    happy: happiness
+    relaxed: relaxation
