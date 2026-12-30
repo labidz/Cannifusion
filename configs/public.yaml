@@ -1,0 +1,4 @@
+work: public
+raw: data/raw
+datasets: [KDE, DFE]
+grid: {protocols: [R, A, T]}

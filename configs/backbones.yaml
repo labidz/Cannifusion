@@ -1,0 +1,10 @@
+dinov2_vitb14_reg: {source: hub, repo: "facebookresearch/dinov2:main", name: dinov2_vitb14_reg}
+resnet50: {source: timm, name: resnet50.a1_in1k, batch: 32}
+efficientnetv2_s: {source: timm, name: tf_efficientnetv2_s.in21k_ft_in1k, batch: 32}
+convnextv2_b: {source: timm, name: convnextv2_base.fcmae_ft_in22k_in1k}
+vit_b16: {source: timm, name: vit_base_patch16_224.augreg_in21k_ft_in1k}
+swinv2_b: {source: timm, name: swinv2_base_window8_256.ms_in1k, kwargs: {window_size: 7}}
+clip: {source: timm, name: vit_base_patch16_clip_224.openai}
+siglip: {source: timm, name: vit_base_patch16_siglip_224.webli}
+vision_mamba: {source: vim, repo: hustvl/Vim-small-midclstok, probe: false}
+tiny: {source: tiny}

@@ -1,0 +1,6 @@
+work: sample
+raw: data/sample
+standin: {datasets: [KDE, DFE, PAN, BRE, POS], scale: 0.03, size: 160}
+model: {force_backbone: tiny, pretrained: false}
+train: {img: 96, resize: 110, epochs: 2, warmup: 1, workers: 0}
+efficiency: {steps: 3, latency_iters: 5}

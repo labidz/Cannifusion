@@ -1,0 +1,55 @@
+work: .
+raw: data/raw
+datasets: [KDE, DFE, PAN, BRE, POS]
+standin: {datasets: [], scale: 1.0, size: 256, seed: 7}
+clean:
+  yolo: yolov8x.pt
+  conf: 0.45
+  min_box: 0.15
+  auto_drop: [KDE]
+  hamming: 6
+  manual_review: null
+  dog_regex: '^([A-Za-z0-9]+)_'
+split: {folds: 5, train: 0.7, val: 0.1, test: 0.2, seed: 42}
+grid:
+  seed: 42
+  seeds: [42, 123, 456, 789, 2025]
+  protocols: [R, A, B, C, T, V]
+model:
+  backbone: dinov2_vitb14_reg
+  force_backbone: null
+  pretrained: true
+  tune: lora
+  lora_r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  K: 6
+  heads: 12
+  da: 36
+  relational: true
+  use_global: true
+  hidden: 192
+  dropout: 0.1
+loss:
+  smoothing: 0.1
+  beta: 0.5
+  lam: 0.1
+  sce_alpha: 0.1
+  sce_beta: 1.0
+  sce_clip: 0.0001
+train:
+  img: 224
+  resize: 256
+  frames: 8
+  jitter: [0.2, 0.0, 0.0, 0.0]
+  epochs: 30
+  warmup: 5
+  patience: 7
+  lr: 0.0001
+  weight_decay: 0.0001
+  batch: 16
+  eval_batch: 32
+  workers: 4
+  amp: true
+efficiency: {steps: 50, latency_iters: 100}
+attention: {per_dataset: 40, iou: 0.5, level: 0.5}

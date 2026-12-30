@@ -1,0 +1,39 @@
+canifusion: {}
+dinov2_ft:
+  model: {tune: full, K: 0, relational: false, hidden: 0}
+  loss: {beta: 0.0, lam: 0.0}
+dinov2_ft_robust:
+  model: {tune: full, K: 0, relational: false, hidden: 0}
+single_query:
+  model: {K: 1, relational: false, hidden: 600}
+lora_linear:
+  model: {K: 0, relational: false, hidden: 0}
+lora_mlp:
+  model: {K: 0, relational: false, hidden: 600}
+k1:
+  model: {K: 1, hidden: 668}
+k1_unified:
+  model: {K: 1, hidden: 673}
+k2:
+  model: {K: 2, hidden: 447}
+k4:
+  model: {K: 4, hidden: 269}
+k8:
+  model: {K: 8, hidden: 149}
+no_relational:
+  model: {relational: false}
+no_global:
+  model: {use_global: false}
+no_diversity:
+  loss: {lam: 0.0}
+no_robust:
+  loss: {beta: 0.0}
+no_lora:
+  model: {tune: frozen}
+reference_ft:
+  model: {tune: full, K: 0, relational: false, hidden: 0}
+  loss: {beta: 0.0, lam: 0.0}
+reference_lp:
+  model: {tune: frozen, K: 0, relational: false, hidden: 0}
+  loss: {beta: 0.0, lam: 0.0}
+  train: {lr: 0.001}

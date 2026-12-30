@@ -1,0 +1,3 @@
+work: standin
+raw: data/raw
+standin: {datasets: [PAN, BRE, POS]}
